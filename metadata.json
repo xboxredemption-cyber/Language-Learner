@@ -1,0 +1,8 @@
+{
+  "name": "LingoGem: AI Language Master",
+  "description": "A comprehensive language learning application featuring AI-powered virtual mentors, interactive flashcards, structured modules, and multi-modal quizzes.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
